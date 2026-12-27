@@ -1,4 +1,4 @@
-# Hi, I'm Thrilok 👋
+# Hi, Iam Thrilok 👋
 
 Computer Science Student | Open Source Developer
 
